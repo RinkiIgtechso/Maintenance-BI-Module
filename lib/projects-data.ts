@@ -1,0 +1,133 @@
+export const projectsData = [
+  {
+    customer: "TurboFin",
+    expedientes: [
+      {
+        code: "EXP-2024-001",
+        contrato: "CONT-MX-2024-045",
+        region: "Centro",
+        type: "Full Service",
+        start_date: "2024-01-15",
+        end_date: "2027-01-15",
+        units: 254,
+        status: "Activo",
+        costs: { total: 1890149, average: 16057, forecast: 1700000 },
+        availability: 92.4,
+        sla: { met: 87, breached: 13 },
+        profit: { revenue: 3500000, cost: 2100000, margin: 1400000 },
+        providers: [
+          { name: "Taller Norte", sla: 96, quality: 91, cost_index: 1.02 },
+          { name: "Autotec", sla: 89, quality: 86, cost_index: 0.95 },
+        ],
+        inventory: [
+          { part: "Filtro Aceite", stock: 420, min: 200 },
+          { part: "Bujía", stock: 120, min: 150 },
+        ],
+      },
+      {
+        code: "EXP-2024-002",
+        contrato: "CONT-MX-2024-046",
+        region: "Norte",
+        type: "Arrendamiento Puro",
+        start_date: "2024-03-01",
+        end_date: "2026-03-01",
+        units: 89,
+        status: "Activo",
+        costs: { total: 680000, average: 14200, forecast: 650000 },
+        availability: 88.5,
+        sla: { met: 92, breached: 8 },
+        profit: { revenue: 1200000, cost: 850000, margin: 350000 },
+        providers: [
+          { name: "Servicios del Norte", sla: 94, quality: 88, cost_index: 0.98 },
+          { name: "Taller Express", sla: 86, quality: 82, cost_index: 1.05 },
+        ],
+        inventory: [
+          { part: "Filtro Aceite", stock: 180, min: 100 },
+          { part: "Pastillas de freno", stock: 95, min: 80 },
+        ],
+      },
+    ],
+  },
+  {
+    customer: "Lease & Fleet",
+    expedientes: [
+      {
+        code: "EXP-2024-100",
+        contrato: "CONT-MX-2024-200",
+        region: "Occidente",
+        type: "Full Service",
+        start_date: "2024-02-10",
+        end_date: "2027-02-10",
+        units: 145,
+        status: "Activo",
+        costs: { total: 1250000, average: 15800, forecast: 1180000 },
+        availability: 90.2,
+        sla: { met: 89, breached: 11 },
+        profit: { revenue: 2800000, cost: 1650000, margin: 1150000 },
+        providers: [
+          { name: "Automotriz Occidente", sla: 91, quality: 89, cost_index: 1.01 },
+          { name: "Refacciones Pro", sla: 88, quality: 85, cost_index: 0.97 },
+        ],
+        inventory: [
+          { part: "Filtro Aceite", stock: 320, min: 180 },
+          { part: "Llantas", stock: 45, min: 60 },
+        ],
+      },
+    ],
+  },
+  {
+    customer: "Coca-Cola Norte",
+    expedientes: [
+      {
+        code: "EXP-2024-150",
+        contrato: "CONT-MX-2024-250",
+        region: "Norte",
+        type: "Corporativo",
+        start_date: "2024-01-01",
+        end_date: "2026-12-31",
+        units: 320,
+        status: "Activo",
+        costs: { total: 2450000, average: 17500, forecast: 2300000 },
+        availability: 94.8,
+        sla: { met: 95, breached: 5 },
+        profit: { revenue: 5200000, cost: 2950000, margin: 2250000 },
+        providers: [
+          { name: "Taller Automotriz del Norte", sla: 98, quality: 95, cost_index: 1.03 },
+          { name: "Servicios Mecánicos Express", sla: 92, quality: 88, cost_index: 0.99 },
+        ],
+        inventory: [
+          { part: "Filtro Aceite", stock: 580, min: 300 },
+          { part: "Bujía", stock: 220, min: 200 },
+          { part: "Batería", stock: 35, min: 40 },
+        ],
+      },
+    ],
+  },
+  {
+    customer: "Transportes Rápidos SA",
+    expedientes: [
+      {
+        code: "EXP-2024-075",
+        contrato: "CONT-MX-2024-180",
+        region: "Sur",
+        type: "Arrendamiento Puro",
+        start_date: "2024-04-15",
+        end_date: "2026-04-15",
+        units: 67,
+        status: "En revisión",
+        costs: { total: 520000, average: 13800, forecast: 490000 },
+        availability: 85.3,
+        sla: { met: 84, breached: 16 },
+        profit: { revenue: 980000, cost: 680000, margin: 300000 },
+        providers: [
+          { name: "Taller del Sur", sla: 85, quality: 82, cost_index: 1.08 },
+          { name: "Refacciones Rápidas", sla: 82, quality: 79, cost_index: 1.12 },
+        ],
+        inventory: [
+          { part: "Filtro Aceite", stock: 140, min: 90 },
+          { part: "Amortiguadores", stock: 18, min: 25 },
+        ],
+      },
+    ],
+  },
+]
